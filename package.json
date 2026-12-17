@@ -10,14 +10,14 @@
     "postinstall": "nuxt prepare"
   },
   "dependencies": {
-    "@nuxt/ui": "^4.13.2",
+    "@nuxt/ui": "^4.13.3",
     "nuxt": "^4.7.1",
     "tailwindcss": "^4.3.5",
     "vue": "^3.5.47",
-    "vue-router": "^5.7.1"
+    "vue-router": "^5.7.2"
   },
   "devDependencies": {
-    "@iconify-json/lucide": "^1.2.166",
+    "@iconify-json/lucide": "^1.2.167",
     "@nuxt/devtools": "^4.3.0",
     "prettier": "^3.10.3",
     "prettier-plugin-tailwindcss": "^0.8.1"
