@@ -17,8 +17,8 @@
     "vue-router": "^5.7.6"
   },
   "devDependencies": {
-    "@iconify-json/lucide": "^1.2.168",
-    "@nuxt/devtools": "^4.3.0",
+    "@iconify-json/lucide": "^1.2.169",
+    "@nuxt/devtools": "^4.4.0",
     "prettier": "^3.10.3",
     "prettier-plugin-tailwindcss": "^0.8.1"
   }
